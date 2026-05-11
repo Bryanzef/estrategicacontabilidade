@@ -1,0 +1,52 @@
+@media (max-width: 1024px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-block {
+    grid-template-columns: 1fr;
+  }
+
+  .map-wrap {
+    order: -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .site-nav {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .container {
+    width: min(100% - 1.5rem, 1180px);
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero__actions .btn {
+    justify-content: center;
+  }
+
+  .hub-mosaic {
+    grid-auto-rows: 120px;
+  }
+}
+
+@media (min-width: 900px) {
+  .diff-grid {
+    grid-template-columns: 1fr 0.5fr;
+  }
+}
+
+@media (min-width: 1400px) {
+  :root {
+    --container-width: min(1240px, calc(100% - 3rem));
+  }
+}
